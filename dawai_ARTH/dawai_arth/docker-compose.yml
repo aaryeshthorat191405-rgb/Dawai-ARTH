@@ -1,0 +1,19 @@
+services:
+  ml-tests:            # Python regression tests + pipeline evaluation
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.ml
+
+  apk-build:           # Builds the Android debug APK into ./out
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.apk
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./out:/out
+      - gradle-cache:/root/.gradle
+
+volumes:
+  gradle-cache:

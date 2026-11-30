@@ -1,0 +1,4 @@
+sdk.dir=/path/to/Android/sdk
+ANTHROPIC_API_KEY=sk-ant-...      # LLM layer
+OPENAI_API_KEY=sk-...             # Whisper speech-to-text (optional)
+WISPR_FLOW_API_KEY=               # Wispr Flow Voice API (optional, access granted by Wispr)

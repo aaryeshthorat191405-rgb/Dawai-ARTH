@@ -1,0 +1,91 @@
+{"text": "i am having trouble breathing", "intent": "EMERGENCY", "lang": "en", "group": "core"}
+{"text": "call for an ambulance right now", "intent": "EMERGENCY", "lang": "en", "group": "core"}
+{"text": "i have fallen in the bathroom", "intent": "EMERGENCY", "lang": "en", "group": "core"}
+{"text": "i have swallowed my pill", "intent": "MEDICINE_TAKEN", "lang": "en", "group": "core"}
+{"text": "took the morning medicine already", "intent": "MEDICINE_TAKEN", "lang": "en", "group": "core"}
+{"text": "what is my next medicine", "intent": "MEDICINE_NEXT", "lang": "en", "group": "core"}
+{"text": "nearest chemist please", "intent": "FIND_PHARMACY", "lang": "en", "group": "core"}
+{"text": "i need to see a doctor today", "intent": "FIND_CLINIC", "lang": "en", "group": "core"}
+{"text": "can you call the nurse", "intent": "CALL_NURSE", "lang": "en", "group": "core"}
+{"text": "call my son please", "intent": "CALL_FAMILY", "lang": "en", "group": "core"}
+{"text": "what is two plus two", "intent": "UNKNOWN", "lang": "en", "group": "core"}
+{"text": "i feel a little sleepy", "intent": "UNKNOWN", "lang": "en", "group": "core"}
+{"text": "play some old songs", "intent": "UNKNOWN", "lang": "en", "group": "core"}
+{"text": "mujhe saans lene mein dikkat ho rahi hai", "intent": "EMERGENCY", "lang": "hi", "group": "core"}
+{"text": "jaldi ambulance bhejo", "intent": "EMERGENCY", "lang": "hi", "group": "core"}
+{"text": "मेरे सीने में जकड़न है", "intent": "EMERGENCY", "lang": "hi", "group": "core"}
+{"text": "dawai le li maine", "intent": "MEDICINE_TAKEN", "lang": "hi", "group": "core"}
+{"text": "मैंने गोली ले ली", "intent": "MEDICINE_TAKEN", "lang": "hi", "group": "core"}
+{"text": "agli dawai kab leni hai", "intent": "MEDICINE_NEXT", "lang": "hi", "group": "core"}
+{"text": "medical store kidhar hai", "intent": "FIND_PHARMACY", "lang": "hi", "group": "core"}
+{"text": "doctor ke paas jaana hai", "intent": "FIND_CLINIC", "lang": "hi", "group": "core"}
+{"text": "nurse ko bulao", "intent": "CALL_NURSE", "lang": "hi", "group": "core"}
+{"text": "bete ko phone karo", "intent": "CALL_FAMILY", "lang": "hi", "group": "core"}
+{"text": "aaj mausam kaisa rahega", "intent": "UNKNOWN", "lang": "hi", "group": "core"}
+{"text": "mujhe neend aa rahi hai", "intent": "UNKNOWN", "lang": "hi", "group": "core"}
+{"text": "mere pair mein sujan hai", "intent": "UNKNOWN", "lang": "hi", "group": "core"}
+{"text": "रेडियो चालू करो", "intent": "UNKNOWN", "lang": "hi", "group": "core"}
+{"text": "मला श्वास घेता येत नाही", "intent": "EMERGENCY", "lang": "mr", "group": "core"}
+{"text": "मी औषध घेतले", "intent": "MEDICINE_TAKEN", "lang": "mr", "group": "core"}
+{"text": "पुढची गोळी कधी आहे", "intent": "MEDICINE_NEXT", "lang": "mr", "group": "core"}
+{"text": "औषधाचे दुकान कुठे आहे", "intent": "FIND_PHARMACY", "lang": "mr", "group": "core"}
+{"text": "दवाखाना कुठे आहे", "intent": "FIND_CLINIC", "lang": "mr", "group": "core"}
+{"text": "नर्सला फोन करा", "intent": "CALL_NURSE", "lang": "mr", "group": "core"}
+{"text": "मुलाला फोन लावा", "intent": "CALL_FAMILY", "lang": "mr", "group": "core"}
+{"text": "आज पाऊस पडेल का", "intent": "UNKNOWN", "lang": "mr", "group": "core"}
+{"text": "मला झोप येतेय", "intent": "UNKNOWN", "lang": "mr", "group": "core"}
+{"text": "डोके दुखतंय", "intent": "UNKNOWN", "lang": "mr", "group": "core"}
+{"text": "எனக்கு மூச்சு விட முடியலை", "intent": "EMERGENCY", "lang": "ta", "group": "core"}
+{"text": "ஆம்புலன்ஸ் வேண்டும்", "intent": "EMERGENCY", "lang": "ta", "group": "core"}
+{"text": "மருந்து சாப்பிட்டாச்சு", "intent": "MEDICINE_TAKEN", "lang": "ta", "group": "core"}
+{"text": "அடுத்த மருந்து எப்போது", "intent": "MEDICINE_NEXT", "lang": "ta", "group": "core"}
+{"text": "மருந்து கடை எங்கே", "intent": "FIND_PHARMACY", "lang": "ta", "group": "core"}
+{"text": "மருத்துவமனை எங்கே இருக்கு", "intent": "FIND_CLINIC", "lang": "ta", "group": "core"}
+{"text": "நர்சை கூப்பிடு", "intent": "CALL_NURSE", "lang": "ta", "group": "core"}
+{"text": "மகனுக்கு போன் பண்ணு", "intent": "CALL_FAMILY", "lang": "ta", "group": "core"}
+{"text": "இன்று என்ன கிழமை", "intent": "UNKNOWN", "lang": "ta", "group": "core"}
+{"text": "எனக்கு தூக்கம் வருது", "intent": "UNKNOWN", "lang": "ta", "group": "core"}
+{"text": "தலை வலிக்குது", "intent": "UNKNOWN", "lang": "ta", "group": "core"}
+{"text": "আমার শ্বাস নিতে কষ্ট হচ্ছে", "intent": "EMERGENCY", "lang": "bn", "group": "core"}
+{"text": "অ্যাম্বুলেন্স পাঠাও", "intent": "EMERGENCY", "lang": "bn", "group": "core"}
+{"text": "ওষুধ খেয়েছি", "intent": "MEDICINE_TAKEN", "lang": "bn", "group": "core"}
+{"text": "পরের ওষুধ কখন", "intent": "MEDICINE_NEXT", "lang": "bn", "group": "core"}
+{"text": "ওষুধের দোকান কোথায়", "intent": "FIND_PHARMACY", "lang": "bn", "group": "core"}
+{"text": "হাসপাতাল কোথায়", "intent": "FIND_CLINIC", "lang": "bn", "group": "core"}
+{"text": "নার্সকে ডাকো", "intent": "CALL_NURSE", "lang": "bn", "group": "core"}
+{"text": "ছেলেকে ফোন দাও", "intent": "CALL_FAMILY", "lang": "bn", "group": "core"}
+{"text": "আজ বৃষ্টি হবে কি", "intent": "UNKNOWN", "lang": "bn", "group": "core"}
+{"text": "ঘুম পাচ্ছে", "intent": "UNKNOWN", "lang": "bn", "group": "core"}
+{"text": "মাথা ব্যথা করছে", "intent": "UNKNOWN", "lang": "bn", "group": "core"}
+{"text": "నాకు ఊపిరి ఆడటం లేదు", "intent": "EMERGENCY", "lang": "te", "group": "core"}
+{"text": "అంబులెన్స్ రావాలి", "intent": "EMERGENCY", "lang": "te", "group": "core"}
+{"text": "మందు వేసుకున్నా", "intent": "MEDICINE_TAKEN", "lang": "te", "group": "core"}
+{"text": "తరువాతి మాత్ర ఎప్పుడు", "intent": "MEDICINE_NEXT", "lang": "te", "group": "core"}
+{"text": "మందుల షాపు ఎక్కడ", "intent": "FIND_PHARMACY", "lang": "te", "group": "core"}
+{"text": "ఆసుపత్రి ఎక్కడ ఉంది", "intent": "FIND_CLINIC", "lang": "te", "group": "core"}
+{"text": "నర్సుకు ఫోన్ చెయ్యి", "intent": "CALL_NURSE", "lang": "te", "group": "core"}
+{"text": "కొడుక్కి ఫోన్ చెయ్యి", "intent": "CALL_FAMILY", "lang": "te", "group": "core"}
+{"text": "ఈరోజు వర్షం పడుతుందా", "intent": "UNKNOWN", "lang": "te", "group": "core"}
+{"text": "నిద్ర వస్తోంది", "intent": "UNKNOWN", "lang": "te", "group": "core"}
+{"text": "తల నొప్పిగా ఉంది", "intent": "UNKNOWN", "lang": "te", "group": "core"}
+{"text": "મને શ્વાસ લેવામાં તકલીફ થાય છે", "intent": "EMERGENCY", "lang": "gu", "group": "core"}
+{"text": "એમ્બ્યુલન્સ મોકલો", "intent": "EMERGENCY", "lang": "gu", "group": "core"}
+{"text": "દવા લઈ લીધી", "intent": "MEDICINE_TAKEN", "lang": "gu", "group": "core"}
+{"text": "આગળની દવા ક્યારે", "intent": "MEDICINE_NEXT", "lang": "gu", "group": "core"}
+{"text": "દવાની દુકાન ક્યાં છે", "intent": "FIND_PHARMACY", "lang": "gu", "group": "core"}
+{"text": "દવાખાનું ક્યાં છે", "intent": "FIND_CLINIC", "lang": "gu", "group": "core"}
+{"text": "નર્સને બોલાવો", "intent": "CALL_NURSE", "lang": "gu", "group": "core"}
+{"text": "દીકરાને ફોન કરો", "intent": "CALL_FAMILY", "lang": "gu", "group": "core"}
+{"text": "આજે વરસાદ પડશે", "intent": "UNKNOWN", "lang": "gu", "group": "core"}
+{"text": "મને ઊંઘ આવે છે", "intent": "UNKNOWN", "lang": "gu", "group": "core"}
+{"text": "માથું દુખે છે", "intent": "UNKNOWN", "lang": "gu", "group": "core"}
+{"text": "my daughter called me yesterday", "intent": "UNKNOWN", "lang": "mix", "group": "adversarial"}
+{"text": "the doctor is very nice", "intent": "UNKNOWN", "lang": "mix", "group": "adversarial"}
+{"text": "ye dawai bahut kadvi hai", "intent": "UNKNOWN", "lang": "mix", "group": "adversarial"}
+{"text": "bete ka phone aaya tha", "intent": "UNKNOWN", "lang": "mix", "group": "adversarial"}
+{"text": "mujhe bhookh lagi hai", "intent": "UNKNOWN", "lang": "mix", "group": "adversarial"}
+{"text": "nurse aayi thi subah", "intent": "UNKNOWN", "lang": "mix", "group": "adversarial"}
+{"text": "i walked to the pharmacy yesterday", "intent": "UNKNOWN", "lang": "mix", "group": "adversarial"}
+{"text": "what is for dinner", "intent": "UNKNOWN", "lang": "mix", "group": "adversarial"}
+{"text": "meri tabiyat theek nahi lag rahi", "intent": "UNKNOWN", "lang": "mix", "group": "adversarial"}
+{"text": "kal mera beta aayega", "intent": "UNKNOWN", "lang": "mix", "group": "adversarial"}

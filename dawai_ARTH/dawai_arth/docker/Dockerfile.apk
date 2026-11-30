@@ -1,0 +1,5 @@
+FROM ghcr.io/cirruslabs/android-sdk:34
+WORKDIR /project
+COPY . .
+RUN chmod +x docker/build-apk.sh
+ENTRYPOINT ["docker/build-apk.sh"]
